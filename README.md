@@ -14,12 +14,12 @@ This project uses SQL to explore which games, genres, publishers and release yea
 
 ## Data
 | Table | Contents | Key columns used |
-|---|---|---|
+
 | `games_description` | Game details | `game_id`, `game_name`, `genre`, `publisher`, `year_released` |
 | `games_revenue` | Sales | `game_id`, `number_of_purchases`, `unit_price` |
 | `games_reviews` | Review activity | `game_id`, `number_of_reviews_from_purchased_people`, `number_of_english_reviews`, `helpful`, `funny` |
 
-**Source:** [add where the data came from]
+
 
 ## Approach
 - **Cleaning:** standardised genre labels ("Actioned" to "Action", "Strategies" to "Strategy")
@@ -32,23 +32,13 @@ This project uses SQL to explore which games, genres, publishers and release yea
 `UPDATE`, `INNER JOIN`, `LEFT JOIN`, `GROUP BY`, aggregate functions (`SUM`, `AVG`, `MIN`, `MAX`), subqueries, `ORDER BY` with `LIMIT`, `ROUND`
 
 ## Key findings
-| Question | Result |
-|---|---|
-| Top game by revenue | [game, revenue] |
-| Top 3 genres | [genres, revenue] |
-| Top release year | [year, revenue] |
-| Top publisher | [publisher, revenue] |
-| Average review percentage | [x%] |
-| Average English review percentage | [x%] |
-| Helpful tags: highest and lowest genre | [genres, %] |
-| Funny tags: highest and lowest genre | [genres, %] |
+Top game by revenue 
+Top 3 genres 
+Top release year
+Top publisher
+Average review percentage
+Average English review percentage
+Helpful tags: highest and lowest genre
+Funny tags: highest and lowest genre
 
-## What this means
-- [One finding and what a games business could do about it]
-- [A second finding]
-- [A limitation of the data, or what you would analyse next]
 
-## How to run
-1. Open MySQL and run the first two lines of `games_analysis.sql` to create the `games` schema.
-2. Import the three tables into it.
-3. Run the remaining queries in order.
