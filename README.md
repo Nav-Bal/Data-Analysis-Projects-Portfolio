@@ -79,6 +79,8 @@ In this section, I am listing my data analytics course projects, briefly describ
 ### Airline Social Media Analysis
 **Goal:** To understand when and how people post about airlines on social media.
 
+**Workbook:** [`airline_social_media_analysis.xlsx`](airline_social_media_analysis.xlsx)
+
 **Description:** An individual course project using 27,000 posts and replies. The project involved data preparation with Power Query, pivot tables, conditional formatting and lookup formulas. The data file isn't published because it contains user names and messages.
 
 **Skills:** Power Query, pivot tables, conditional formatting, VLOOKUP, SUMIF, AVERAGEIF, COUNTIF, SUMPRODUCT.
@@ -90,7 +92,7 @@ In this section, I am listing my data analytics course projects, briefly describ
 ### Supermarket Sales Analysis
 **Goal:** To understand revenue and profit by customer type and product line.
 
-**Code:** [`supermarket_sales_analysis.xlsx`](supermarket_sales_analysis.xlsx)
+**Workbook:** [`supermarket_sales_analysis.xlsx`](supermarket_sales_analysis.xlsx)
 
 **Description:** An individual course project using 1,003 supermarket transactions. The project involved data preparation, handling missing values, pivot tables, formulas and gross profit analysis.
 
