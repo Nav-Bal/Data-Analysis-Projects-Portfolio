@@ -51,7 +51,7 @@ I'm a data analyst based in Christchurch, New Zealand. I have an IT background (
 - Posts created at night had the highest number of "high" status entries (8,492)
 
 ### Video Game Sales and Review Analysis
-**Code:** 
+**Code:** https://github.com/Nav-Bal/Game-Analysis/blob/main/games_analysis.sql
 
 **Description:** An individual course project analysing three tables of video game details, revenue and reviews. It covers cleaning genre labels, revenue by game, genre, release year and publisher, review percentages and engagement ratios.
 
