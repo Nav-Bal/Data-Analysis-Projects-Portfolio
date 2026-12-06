@@ -20,7 +20,7 @@ This is a repository to present my skills, share projects and record my progress
 I'm a data analyst based in Christchurch, New Zealand. I have an IT background (Bachelor of Computer Applications, Graduate Diploma in Information Assurance and Security) and have worked in retail and hospitality management since 2016. I'm now moving back into technology through data analytics.
 
 ### Supermarket Sales Analysis
-**Workbook:** [`supermarket_sales_analysis.xlsx`](supermarket_sales_analysis.xlsx)
+**Workbook:** (https://github.com/Nav-Bal/Data-Analysis-Projects-Portfolio/blob/main/Supermarket%20Analysis.xlsx)
 
 **Description:** An individual course project analysing 1,003 supermarket transactions, covering data preparation, missing values, customer types, product lines and gross profit.
 
