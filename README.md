@@ -27,7 +27,7 @@ In this section, I am listing my data analytics course projects, briefly describ
 ### House Price Prediction
 **Goal:** To predict house prices from property features and compare two regression models.
 
-**Code:** [`house_price_prediction.ipynb`](house_price_prediction.ipynb)
+**Code:** [`house_price_prediction.ipynb`](house_price_prediction.ipynb)https://github.com/Nav-Bal/Data-Analysis-Projects-Portfolio/blob/main/Predictive%20House%20Price%20Analysis.ipynb
 
 **Description:** A group course project using 500 house records with seven features, including size, bedrooms and distance to the city centre. The project involved loading the data, exploratory data analysis (EDA), correlation analysis, and comparing Multiple Linear Regression with a Random Forest model using an 80/20 train/test split. I did the regression modelling.
 
