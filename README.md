@@ -40,7 +40,7 @@ In this section, I am listing my data analytics course projects, briefly describ
 ### Retail Sales Exploratory Data Analysis
 **Goal:** To explore retail sales from 2015 to 2018 and identify sales patterns and outliers.
 
-**Code:** [`retail_sales_eda.ipynb`](retail_sales_eda.ipynb)
+**Code:** [`retail_sales_eda.ipynb`](retail_sales_eda.ipynb)https://github.com/Nav-Bal/Data-Analysis-Projects-Portfolio/blob/main/Exploratory%20Data%20Analysis%20(EDA)%20with%20Online%20Sales%20Dataset%20using%20Pandas%20and%20Matplotlib_Seaborn.ipynb
 
 **Description:** The dataset contains sales, invoice and product tables. The project involved loading and merging the data, summary statistics, outlier checks, visualisation, correlation, grouping and pivot tables.
 
