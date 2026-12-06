@@ -79,7 +79,7 @@ In this section, I am listing my data analytics course projects, briefly describ
 ### Airline Social Media Analysis
 **Goal:** To understand when and how people post about airlines on social media.
 
-**Workbook:** [`airline_social_media_analysis.xlsx`](airline_social_media_analysis.xlsx)
+**Workbook:** [`airline_social_media_analysis.xlsx`](airline_social_media_analysis.xlsx)https://github.com/Nav-Bal/Data-Analysis-Projects-Portfolio/blob/main/Airline%20Social%20Media%20Analysis.xlsx
 
 **Description:** An individual course project using 27,000 posts and replies. The project involved data preparation with Power Query, pivot tables, conditional formatting and lookup formulas. The data file isn't published because it contains user names and messages.
 
