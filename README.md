@@ -66,7 +66,7 @@ In this section, I am listing my data analytics course projects, briefly describ
 ### Online Retail Sales Dashboard
 **Goal:** To present online retail sales from 2015 to 2018 as an interactive report.
 
-**Code:** [`online_sales_dashboard.pbix`](online_sales_dashboard.pbix)
+**Code:** [`online_sales_dashboard.pbix`](online_sales_dashboard.pbix)https://github.com/Nav-Bal/Data-Analysis-Projects-Portfolio/blob/main/Online%20Sales%20Retailer%20Analysis%20in%20Power%20BI.pbix
 
 **Description:** A group course project with pages for overall sales, products, countries, a top five country comparison, year-to-date performance and a 90 day forecast. I did the demographics analysis and the forecasting.
 
