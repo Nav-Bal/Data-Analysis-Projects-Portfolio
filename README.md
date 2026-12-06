@@ -109,7 +109,7 @@ In this section, I am listing my data analytics course projects, briefly describ
 ## Courses
 - AI Powered Data Analyst Accelerator, Mission Ready (2026-27) NZ
 - Graduate Diploma in Information Assurance and Security, Whiteria and Weltec, (2015-2016) NZ
-- Bachelor of Computer Applications Bebe Nanaki University College, (2011-2014) India
+- Bachelor of Computer Applications, Bebe Nanaki University College, (2011-2014) India
 
 
 # Contact
