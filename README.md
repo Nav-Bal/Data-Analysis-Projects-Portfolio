@@ -92,7 +92,7 @@ In this section, I am listing my data analytics course projects, briefly describ
 ### Supermarket Sales Analysis
 **Goal:** To understand revenue and profit by customer type and product line.
 
-**Workbook:** [`supermarket_sales_analysis.xlsx`](supermarket_sales_analysis.xlsx)
+**Workbook:** [`supermarket_sales_analysis.xlsx`](supermarket_sales_analysis.xlsx)https://github.com/Nav-Bal/Data-Analysis-Projects-Portfolio/blob/main/Supermarket%20Analysis.xlsx
 
 **Description:** An individual course project using 1,003 supermarket transactions. The project involved data preparation, handling missing values, pivot tables, formulas and gross profit analysis.
 
