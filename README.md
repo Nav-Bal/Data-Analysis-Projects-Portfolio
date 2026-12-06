@@ -16,7 +16,7 @@ This is a repository to present my skills, share projects and record my progress
 - [Courses](#courses)
 - [Contact](#contact)
 
-- ## About
+## About
 I'm a data analyst based in Christchurch, New Zealand. I have an IT background (Bachelor of Computer Applications, Graduate Diploma in Information Assurance and Security) and have worked in retail and hospitality management since 2016. I'm now moving back into technology through data analytics.
 
 ### Supermarket Sales Analysis
@@ -34,7 +34,7 @@ I'm a data analyst based in Christchurch, New Zealand. I have an IT background (
 - Members contributed slightly more revenue than normal customers (50.85% against 49.15%)
 
   
-- ### Airline Social Media Analysis
+### Airline Social Media Analysis
 **Description:** An individual course project analysing 27,000 social media posts and replies relating to airlines. The data file isn't published because it contains user names and messages.
 
 **Workbook** https://github.com/Nav-Bal/Data-Analysis-Projects-Portfolio/blob/main/Airline%20Social%20Media%20Analysis.xlsx
@@ -92,7 +92,7 @@ I'm a data analyst based in Christchurch, New Zealand. I have an IT background (
 - Quantity and sales were strongly correlated (0.98), though large outliers may influence this
 
 ### House Price Prediction
-**Code:** [`house_price_prediction.ipynb`](house_price_prediction.ipynb)
+**Code:** https://github.com/Nav-Bal/Data-Analysis-Projects-Portfolio/blob/main/Predictive%20House%20Price%20Analysis.ipynb
 
 **Description:** A course group project predicting house prices from 500 records with seven features, including size, bedrooms and distance to the city centre. It compares Multiple Linear Regression with a Random Forest model using an 80/20 train/test split.
 
