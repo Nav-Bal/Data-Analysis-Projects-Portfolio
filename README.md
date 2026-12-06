@@ -53,7 +53,7 @@ In this section, I am listing my data analytics course projects, briefly describ
 ### Video Game Sales and Review Analysis
 **Goal:** To find which games, genres and publishers earn the most revenue and how players engage through reviews.
 
-**Code:** [`games_analysis.sql`](games_analysis.sql)
+**Code:** [`games_analysis.sql`](games_analysis.sql)https://github.com/Nav-Bal/Data-Analysis-Projects-Portfolio/blob/main/games_analysis.sql
 
 **Description:** An individual course project using three tables of game details, revenue and reviews. The project involved cleaning genre labels, calculating revenue by game, genre, release year and publisher, and analysing review percentages and engagement ratios.
 
