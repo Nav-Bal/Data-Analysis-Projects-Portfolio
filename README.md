@@ -17,7 +17,9 @@ This is a repository to present my skills, share projects and record my progress
 - [Contact](#contact)
 
 ## About
-I'm a data analyst based in Christchurch, New Zealand. I have an IT background (Bachelor of Computer Applications, Graduate Diploma in Information Assurance and Security) and have worked in retail and hospitality management since 2016. I'm now moving back into technology through data analytics.
+I'm an IT graduate with a Bachelor of Computer Applications and a Graduate Diploma in Information Assurance and Security. I'm currently developing my skills in data analytics and data engineering through hands-on training at Mission Ready.
+
+I enjoy exploring data to uncover insights, solve problems and support better business decisions. My training and projects have given me practical experience with SQL, Excel, Power BI, Python (Pandas).
 
 ### Supermarket Sales Analysis
 **Workbook:** (https://github.com/Nav-Bal/Data-Analysis-Projects-Portfolio/blob/main/Supermarket%20Analysis.xlsx)
@@ -53,11 +55,10 @@ I'm a data analyst based in Christchurch, New Zealand. I have an IT background (
 
 **Description:** A course group project analysing three tables of video game details, revenue and reviews. It covers cleaning genre labels, revenue by game, genre, release year and publisher, review percentages and engagement ratios.
 
-**My contribution:** I completed all of the work on this project.
-
 **Skills:** data cleaning, joins, aggregate functions, subqueries
 
 **Technology:** MySQL
+
 **Results:**
 - Action earned about 78% of total revenue (1.26 billion of 1.62 billion)
 - Counter-Strike was the top game, Valve the top publisher and 2012 the top release year
@@ -106,8 +107,8 @@ I'm a data analyst based in Christchurch, New Zealand. I have an IT background (
 - Next step: use cross-validation to check that the difference holds across different splits
 
 ## Skills
-- **Tools:** Excel, SQL, Power BI, Python (Pandas),scikit-learn, Matplotlib, Seaborn
-- **Methods:** exploratory data analysis, time series forecasting, machine learning basics
+- **Tools:** Excel, SQL, Power BI, Python (Pandas), Scikit-learn, Matplotlib, Seaborn
+- **Methods:** Exploratory data analysis, Time series forecasting, Machine learning basics
 
 ## Courses
 MIssion Ready- AI Powered Data Analyst Accelerator (2026-27)
