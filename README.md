@@ -19,7 +19,7 @@ This is a repository to present my skills, share projects and record my progress
 - [Contact](#contact)
 ## About
 I'm an IT graduate with a Bachelor of Computer Applications and a Graduate Diploma in Information Assurance and Security. I'm currently developing my skills in data analytics and data engineering through hands-on training at Mission Ready.
-I enjoy exploring data to uncover insights, solve problems and support better business decisions. My training and projects have given me practical experience with SQL, Excel, Power BI, Python (Pandas).
+I enjoy exploring data to uncover insights, solve problems and support better business decisions. My training and projects have given me practical experience with SQL, Excel, Power BI, Python.
 
 ## Portfolio Projects
 In this section, I am listing my data analytics course projects, briefly describing the technology used on each project.
