@@ -77,7 +77,7 @@ I'm a data analyst based in Christchurch, New Zealand. I have an IT background (
 - Interactive dashboard
 
 ### Retail Sales Exploratory Data Analysis
-**Code:** [`retail_sales_eda.ipynb`](retail_sales_eda.ipynb)
+**Code:** (https://github.com/Nav-Bal/Data-Analysis-Projects-Portfolio/blob/main/Exploratory%20Data%20Analysis%20(EDA)%20with%20Online%20Sales%20Dataset%20using%20Pandas%20and%20Matplotlib_Seaborn.ipynb)
 
 **Description:** A course project analysing retail transactions from 2015 to 2018, held in sales, invoice and product tables. It covers loading and merging the data, summary statistics, outlier checks, visualisation, correlation, grouping and pivot tables.
 
