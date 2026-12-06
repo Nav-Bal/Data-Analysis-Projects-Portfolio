@@ -37,7 +37,7 @@ I'm a data analyst based in Christchurch, New Zealand. I have an IT background (
 - ### Airline Social Media Analysis
 **Description:** An individual course project analysing 27,000 social media posts and replies relating to airlines. The data file isn't published because it contains user names and messages.
 
-**My contribution:** I completed this project individually.
+**Workbook** https://github.com/Nav-Bal/Data-Analysis-Projects-Portfolio/blob/main/Airline%20Social%20Media%20Analysis.xlsx
 
 **Skills:** Power Query, pivot tables, conditional formatting, VLOOKUP, SUMIF, AVERAGEIF, COUNTIF, SUMPRODUCT
 
