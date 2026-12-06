@@ -24,8 +24,6 @@ I'm a data analyst based in Christchurch, New Zealand. I have an IT background (
 
 **Description:** An individual course project analysing 1,003 supermarket transactions, covering data preparation, missing values, customer types, product lines and gross profit.
 
-**My contribution:** I completed this project individually.
-
 **Skills:** data cleaning, filtering, pivot tables, formulas, profit margin analysis
 
 **Technology:** Excel
@@ -53,7 +51,7 @@ I'm a data analyst based in Christchurch, New Zealand. I have an IT background (
 ### Video Game Sales and Review Analysis
 **Code:** https://github.com/Nav-Bal/Game-Analysis/blob/main/games_analysis.sql
 
-**Description:** An individual course project analysing three tables of video game details, revenue and reviews. It covers cleaning genre labels, revenue by game, genre, release year and publisher, review percentages and engagement ratios.
+**Description:** A course group project analysing three tables of video game details, revenue and reviews. It covers cleaning genre labels, revenue by game, genre, release year and publisher, review percentages and engagement ratios.
 
 **My contribution:** I completed all of the work on this project.
 
@@ -71,8 +69,6 @@ I'm a data analyst based in Christchurch, New Zealand. I have an IT background (
 
 **Description:** A course group project presenting online retail sales from 2015 to 2018 as an interactive report. Pages cover overall sales, products, countries, a top five country comparison, year-to-date performance and a 90 day forecast.
 
-**My contribution:** I did the demographics analysis and the forecasting.
-
 **Skills:** dashboard design, DAX measures, time comparisons, forecasting, slicers and page navigation
 
 **Technology:** Power BI
@@ -84,8 +80,6 @@ I'm a data analyst based in Christchurch, New Zealand. I have an IT background (
 **Code:** [`retail_sales_eda.ipynb`](retail_sales_eda.ipynb)
 
 **Description:** A course project analysing retail transactions from 2015 to 2018, held in sales, invoice and product tables. It covers loading and merging the data, summary statistics, outlier checks, visualisation, correlation, grouping and pivot tables.
-
-**My contribution:** [the parts you worked on]
 
 **Skills:** data preparation, merging, exploratory data analysis, data visualisation
 
@@ -101,8 +95,6 @@ I'm a data analyst based in Christchurch, New Zealand. I have an IT background (
 **Code:** [`house_price_prediction.ipynb`](house_price_prediction.ipynb)
 
 **Description:** A course group project predicting house prices from 500 records with seven features, including size, bedrooms and distance to the city centre. It compares Multiple Linear Regression with a Random Forest model using an 80/20 train/test split.
-
-**My contribution:** I did the regression modelling.
 
 **Skills:** exploratory data analysis, correlation analysis, regression modelling, model evaluation
 
