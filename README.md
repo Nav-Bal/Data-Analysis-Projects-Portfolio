@@ -65,7 +65,7 @@ I'm a data analyst based in Christchurch, New Zealand. I have an IT background (
 - Some review data contains impossible values (over 100%), so language and tag findings need caution
 
 ### Online Retail Sales Dashboard
-**Dashboard:** [[`online_sales_dashboard.pbix`](online_sales_dashboard.pbix)](https://github.com/Nav-Bal/Data-Analysis-Projects-Portfolio/blob/main/Online%20Sales%20Retailer%20Analysis%20in%20Power%20BI.pbix)
+**Dashboard:** (https://github.com/Nav-Bal/Data-Analysis-Projects-Portfolio/blob/main/Online%20Sales%20Retailer%20Analysis%20in%20Power%20BI.pbix)
 
 **Description:** A course group project presenting online retail sales from 2015 to 2018 as an interactive report. Pages cover overall sales, products, countries, a top five country comparison, year-to-date performance and a 90 day forecast.
 
